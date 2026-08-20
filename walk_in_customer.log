@@ -1,0 +1,167 @@
+2026-08-20 17:42:35 | INFO | APPLICATION STARTING
+2026-08-20 17:42:35 | INFO | Connecting to database: walk_in_customers.db
+2026-08-20 17:42:35 | INFO | Database connection successful.
+2026-08-20 17:42:35 | INFO | Checking database table...
+2026-08-20 17:42:35 | INFO | Database table checked successfully.
+2026-08-20 17:42:35 | DEBUG | Existing database columns: ['id', 'date_of_service', 'model_no', 'serial_no', 'dial', 'bracelet', 'screws', 'links', 'customer_name', 'customer_phone', 'service_type', 'created_at', 'notes']
+2026-08-20 17:42:35 | INFO | Creating main window...
+2026-08-20 17:42:35 | DEBUG | Importing PngImagePlugin
+2026-08-20 17:42:35 | DEBUG | STREAM b'IHDR' 16 13
+2026-08-20 17:42:35 | DEBUG | STREAM b'IDAT' 41 8192
+2026-08-20 17:42:37 | INFO | Main window created.
+2026-08-20 17:42:37 | DEBUG | Importing JpegImagePlugin
+2026-08-20 17:42:37 | DEBUG | STREAM b'IHDR' 16 13
+2026-08-20 17:42:37 | DEBUG | STREAM b'PLTE' 41 30
+2026-08-20 17:42:37 | DEBUG | STREAM b'IDAT' 83 1097
+2026-08-20 17:42:37 | DEBUG | Date field set to: 2026-08-20
+2026-08-20 17:42:37 | INFO | All GUI components initialized.
+2026-08-20 17:42:37 | INFO | Starting Tkinter main loop.
+2026-08-20 17:43:04 | INFO | Service selected: Link Adjustments
+2026-08-20 17:43:04 | INFO | Link Adjustments selected
+2026-08-20 17:43:04 | INFO | Hiding Quoted Price controls
+2026-08-20 17:43:10 | INFO | SAVE BUTTON CLICKED
+2026-08-20 17:43:10 | DEBUG | Date of service: 2026-08-20
+2026-08-20 17:43:10 | DEBUG | Model: 126500
+2026-08-20 17:43:10 | DEBUG | Serial: 89898989
+2026-08-20 17:43:10 | DEBUG | Customer: Abdulla
+2026-08-20 17:43:10 | DEBUG | Service: Link Adjustments
+2026-08-20 17:43:10 | INFO | Basic validation successful.
+2026-08-20 17:43:10 | INFO | Processing Link Adjustments.
+2026-08-20 17:43:10 | DEBUG | Adjustment type: Added
+2026-08-20 17:43:10 | DEBUG | Adjustment number: 1
+2026-08-20 17:43:10 | INFO | Link adjustment recorded as: 1 added
+2026-08-20 17:43:10 | INFO | Created timestamp: 2026-08-20 17:43:10
+2026-08-20 17:43:10 | INFO | Inserting customer into database...
+2026-08-20 17:43:10 | ERROR | UNEXPECTED ERROR while saving customer: table walk_in_customers has no column named quoted_price
+Traceback (most recent call last):
+  File "/Users/abdullathajdeen/PycharmProjects/Walk-in_Data/main.py", line 290, in save_customer
+    cursor.execute("""
+    ~~~~~~~~~~~~~~^^^^
+        INSERT INTO walk_in_customers (
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<28 lines>...
+        created_at
+        ^^^^^^^^^^
+    ))
+    ^^
+sqlite3.OperationalError: table walk_in_customers has no column named quoted_price
+2026-08-20 17:46:31 | INFO | Application closing...
+2026-08-20 17:46:31 | INFO | Database connection closed successfully.
+2026-08-20 17:46:31 | INFO | Application closed.
+2026-08-20 17:50:26 | INFO | APPLICATION STARTING
+2026-08-20 17:50:26 | INFO | Connecting to database: walk_in_customers.db
+2026-08-20 17:50:26 | INFO | Database connection successful.
+2026-08-20 17:50:26 | INFO | Checking database table...
+2026-08-20 17:50:26 | INFO | Database table checked successfully.
+2026-08-20 17:50:26 | DEBUG | Existing database columns: ['id', 'date_of_service', 'model_no', 'serial_no', 'dial', 'bracelet', 'screws', 'links', 'customer_name', 'customer_phone', 'service_type', 'created_at', 'notes']
+2026-08-20 17:50:26 | INFO | quoted_price column not found. Adding it...
+2026-08-20 17:50:26 | INFO | quoted_price column added successfully.
+2026-08-20 17:50:26 | INFO | Creating main window...
+2026-08-20 17:50:27 | DEBUG | Importing PngImagePlugin
+2026-08-20 17:50:27 | DEBUG | STREAM b'IHDR' 16 13
+2026-08-20 17:50:27 | DEBUG | STREAM b'IDAT' 41 8192
+2026-08-20 17:50:28 | INFO | Main window created.
+2026-08-20 17:50:28 | DEBUG | Importing JpegImagePlugin
+2026-08-20 17:50:28 | DEBUG | STREAM b'IHDR' 16 13
+2026-08-20 17:50:28 | DEBUG | STREAM b'PLTE' 41 30
+2026-08-20 17:50:28 | DEBUG | STREAM b'IDAT' 83 1097
+2026-08-20 17:50:28 | DEBUG | Date field set to: 2026-08-20
+2026-08-20 17:50:28 | INFO | All GUI components initialized.
+2026-08-20 17:50:28 | INFO | Starting Tkinter main loop.
+2026-08-20 17:50:57 | INFO | Service selected: Link Adjustments
+2026-08-20 17:50:57 | INFO | Link Adjustments selected
+2026-08-20 17:50:57 | INFO | Hiding Quoted Price controls
+2026-08-20 17:51:02 | INFO | SAVE BUTTON CLICKED
+2026-08-20 17:51:02 | DEBUG | Date of service: 2026-08-20
+2026-08-20 17:51:02 | DEBUG | Model: 126500
+2026-08-20 17:51:02 | DEBUG | Serial: S6767676
+2026-08-20 17:51:02 | DEBUG | Customer: Abdulla
+2026-08-20 17:51:02 | DEBUG | Service: Link Adjustments
+2026-08-20 17:51:02 | INFO | Basic validation successful.
+2026-08-20 17:51:02 | INFO | Processing Link Adjustments.
+2026-08-20 17:51:02 | DEBUG | Adjustment type: Added
+2026-08-20 17:51:02 | DEBUG | Adjustment number: 1
+2026-08-20 17:51:02 | INFO | Link adjustment recorded as: 1 added
+2026-08-20 17:51:02 | INFO | Created timestamp: 2026-08-20 17:51:02
+2026-08-20 17:51:02 | INFO | Inserting customer into database...
+2026-08-20 17:51:02 | INFO | Customer saved successfully.
+2026-08-20 17:51:02 | INFO | New record ID: 2
+2026-08-20 17:51:06 | INFO | Clearing form...
+2026-08-20 17:51:06 | DEBUG | Date field set to: 2026-08-20
+2026-08-20 17:51:06 | INFO | Form cleared successfully.
+2026-08-20 17:51:06 | INFO | Save process completed successfully.
+2026-08-20 17:51:35 | INFO | Service selected: Estimation
+2026-08-20 17:51:35 | INFO | Non-link service selected. Hiding adjustment controls
+2026-08-20 17:51:35 | INFO | Link adjustment section hidden.
+2026-08-20 17:51:35 | INFO | Showing Quoted Price controls
+2026-08-20 17:51:38 | INFO | SAVE BUTTON CLICKED
+2026-08-20 17:51:38 | DEBUG | Date of service: 2026-08-20
+2026-08-20 17:51:38 | DEBUG | Model: 123456
+2026-08-20 17:51:38 | DEBUG | Serial: 989898
+2026-08-20 17:51:38 | DEBUG | Customer: Mohamed
+2026-08-20 17:51:38 | DEBUG | Service: Estimation
+2026-08-20 17:51:38 | INFO | Basic validation successful.
+2026-08-20 17:51:38 | DEBUG | Quoted Price: 
+2026-08-20 17:51:38 | WARNING | Validation failed: Quoted Price is empty.
+2026-08-20 17:51:51 | INFO | SAVE BUTTON CLICKED
+2026-08-20 17:51:51 | DEBUG | Date of service: 2026-08-20
+2026-08-20 17:51:51 | DEBUG | Model: 123456
+2026-08-20 17:51:51 | DEBUG | Serial: 989898
+2026-08-20 17:51:51 | DEBUG | Customer: Mohamed
+2026-08-20 17:51:51 | DEBUG | Service: Estimation
+2026-08-20 17:51:51 | INFO | Basic validation successful.
+2026-08-20 17:51:51 | DEBUG | Quoted Price: 6900
+2026-08-20 17:51:51 | INFO | Quoted Price accepted: 6900.00 SAR
+2026-08-20 17:51:51 | INFO | Created timestamp: 2026-08-20 17:51:51
+2026-08-20 17:51:51 | INFO | Inserting customer into database...
+2026-08-20 17:51:51 | INFO | Customer saved successfully.
+2026-08-20 17:51:51 | INFO | New record ID: 3
+2026-08-20 17:51:53 | INFO | Clearing form...
+2026-08-20 17:51:53 | DEBUG | Date field set to: 2026-08-20
+2026-08-20 17:51:53 | INFO | Form cleared successfully.
+2026-08-20 17:51:53 | INFO | Save process completed successfully.
+2026-08-20 17:51:56 | INFO | Application closing...
+2026-08-20 17:51:56 | INFO | Database connection closed successfully.
+2026-08-20 17:51:56 | INFO | Application closed.
+2026-08-20 17:55:45 | INFO | APPLICATION STARTING
+2026-08-20 17:55:45 | INFO | Connecting to database: walk_in_customers.db
+2026-08-20 17:55:45 | INFO | Database connection successful.
+2026-08-20 17:55:45 | INFO | Checking database table...
+2026-08-20 17:55:45 | INFO | Database table checked successfully.
+2026-08-20 17:55:45 | DEBUG | Existing database columns: ['id', 'date_of_service', 'model_no', 'serial_no', 'dial', 'bracelet', 'screws', 'links', 'customer_name', 'customer_phone', 'service_type', 'created_at', 'notes', 'quoted_price']
+2026-08-20 17:55:45 | INFO | Creating main window...
+2026-08-20 17:55:45 | DEBUG | Importing PngImagePlugin
+2026-08-20 17:55:45 | DEBUG | STREAM b'IHDR' 16 13
+2026-08-20 17:55:45 | DEBUG | STREAM b'IDAT' 41 8192
+2026-08-20 17:55:46 | INFO | Main window created.
+2026-08-20 17:55:46 | DEBUG | Importing JpegImagePlugin
+2026-08-20 17:55:46 | DEBUG | STREAM b'IHDR' 16 13
+2026-08-20 17:55:46 | DEBUG | STREAM b'PLTE' 41 30
+2026-08-20 17:55:46 | DEBUG | STREAM b'IDAT' 83 1097
+2026-08-20 17:55:46 | DEBUG | Date field set to: 2026-08-20
+2026-08-20 17:55:46 | INFO | All GUI components initialized.
+2026-08-20 17:55:46 | INFO | Starting Tkinter main loop.
+2026-08-20 17:55:50 | INFO | Application closing...
+2026-08-20 17:55:50 | INFO | Database connection closed successfully.
+2026-08-20 17:55:50 | INFO | Application closed.
+2026-08-20 17:56:02 | INFO | APPLICATION STARTING
+2026-08-20 17:56:02 | INFO | Connecting to database: walk_in_customers.db
+2026-08-20 17:56:02 | INFO | Database connection successful.
+2026-08-20 17:56:02 | INFO | Checking database table...
+2026-08-20 17:56:02 | INFO | Database table checked successfully.
+2026-08-20 17:56:02 | DEBUG | Existing database columns: ['id', 'date_of_service', 'model_no', 'serial_no', 'dial', 'bracelet', 'screws', 'links', 'customer_name', 'customer_phone', 'service_type', 'created_at', 'notes', 'quoted_price']
+2026-08-20 17:56:02 | INFO | Creating main window...
+2026-08-20 17:56:03 | DEBUG | Importing PngImagePlugin
+2026-08-20 17:56:03 | DEBUG | STREAM b'IHDR' 16 13
+2026-08-20 17:56:03 | DEBUG | STREAM b'IDAT' 41 8192
+2026-08-20 17:56:04 | INFO | Main window created.
+2026-08-20 17:56:04 | DEBUG | Importing JpegImagePlugin
+2026-08-20 17:56:04 | DEBUG | STREAM b'IHDR' 16 13
+2026-08-20 17:56:04 | DEBUG | STREAM b'PLTE' 41 30
+2026-08-20 17:56:04 | DEBUG | STREAM b'IDAT' 83 1097
+2026-08-20 17:56:04 | DEBUG | Date field set to: 2026-08-20
+2026-08-20 17:56:04 | INFO | All GUI components initialized.
+2026-08-20 17:56:04 | INFO | Starting Tkinter main loop.
+2026-08-20 17:56:08 | INFO | Application closing...
+2026-08-20 17:56:08 | INFO | Database connection closed successfully.
+2026-08-20 17:56:08 | INFO | Application closed.
