@@ -165,3 +165,24 @@ sqlite3.OperationalError: table walk_in_customers has no column named quoted_pri
 2026-08-20 17:56:08 | INFO | Application closing...
 2026-08-20 17:56:08 | INFO | Database connection closed successfully.
 2026-08-20 17:56:08 | INFO | Application closed.
+2026-08-20 18:42:49 | INFO | APPLICATION STARTING
+2026-08-20 18:42:49 | INFO | Connecting to database: walk_in_customers.db
+2026-08-20 18:42:49 | INFO | Database connection successful.
+2026-08-20 18:42:49 | INFO | Checking database table...
+2026-08-20 18:42:49 | INFO | Database table checked successfully.
+2026-08-20 18:42:49 | DEBUG | Existing database columns: ['id', 'date_of_service', 'model_no', 'serial_no', 'dial', 'bracelet', 'screws', 'links', 'customer_name', 'customer_phone', 'service_type', 'created_at', 'notes', 'quoted_price']
+2026-08-20 18:42:49 | INFO | Creating main window...
+2026-08-20 18:42:49 | DEBUG | Importing PngImagePlugin
+2026-08-20 18:42:49 | DEBUG | STREAM b'IHDR' 16 13
+2026-08-20 18:42:49 | DEBUG | STREAM b'IDAT' 41 8192
+2026-08-20 18:42:49 | INFO | Main window created.
+2026-08-20 18:42:49 | DEBUG | Importing JpegImagePlugin
+2026-08-20 18:42:49 | DEBUG | STREAM b'IHDR' 16 13
+2026-08-20 18:42:49 | DEBUG | STREAM b'PLTE' 41 30
+2026-08-20 18:42:49 | DEBUG | STREAM b'IDAT' 83 1097
+2026-08-20 18:42:49 | DEBUG | Date field set to: 2026-08-20
+2026-08-20 18:42:49 | INFO | All GUI components initialized.
+2026-08-20 18:42:49 | INFO | Starting Tkinter main loop.
+2026-08-20 18:42:51 | INFO | Application closing...
+2026-08-20 18:42:51 | INFO | Database connection closed successfully.
+2026-08-20 18:42:51 | INFO | Application closed.
