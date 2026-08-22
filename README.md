@@ -1,105 +1,41 @@
 # Walk-in-Customer-Data
 
-A simple desktop application for managing Walk-In Customer information using Python, Tkinter, and SQLite.
+A React web app for recording Walk-In Customer information for watch servicing (Rolex/Tudor), converted from the original Tkinter desktop app. Data is stored locally in the browser (`localStorage`).
 
 ## Features
 
-- Customer information management
-- Local SQLite database storage
-- User-friendly Tkinter interface
-- Image support using Pillow
-- Lightweight and easy to set up
+- Customer & watch intake form (model, serial, dial, bracelet, screws, links, notes)
+- Type of Service selection with conditional fields:
+  - **Link Adjustments** — Added/Removed + number of links
+  - **Estimation** — Quoted Price (SAR)
+- Client-side validation matching the original desktop app's rules
+- Records saved to the browser's `localStorage`, no backend required
 
-## Requirements
-
-- Python 3.10 or newer
-- Tkinter (usually included with Python)
-- Pillow
-
----
-
-# Installation
-
-## Option 1: Using uv (Recommended)
-
-### Install uv
+## Development
 
 ```bash
-pip install uv
+npm install
+npm run dev
 ```
 
-### Clone the repository
+## Build
 
 ```bash
-git clone https://github.com/<username>/Walk-in-Customer-Data.git
-cd Walk-in-Customer-Data
+npm run build
+npm run preview
 ```
 
-### Install dependencies
+## Deployment (Vercel)
 
-```bash
-uv sync
-```
+This is a static Vite/React app and deploys to Vercel with zero extra configuration:
 
-### Run the application
+1. Import the repository in [Vercel](https://vercel.com/new).
+2. Framework preset: **Vite** (auto-detected via `vercel.json`).
+3. Build command: `npm run build` — Output directory: `dist`.
+4. Deploy.
 
-```bash
-uv run python main.py
-```
+The included `vercel.json` pins the build/output settings and adds a SPA rewrite so any path serves `index.html`.
 
----
+## Legacy Tkinter app
 
-## Option 2: Using pip
-
-### Clone the repository
-
-```bash
-git clone https://github.com/<username>/Walk-in-Customer-Data.git
-cd Walk-in-Customer-Data
-```
-
-### Create a virtual environment
-
-#### Windows
-
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-```
-
-#### macOS / Linux
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-### Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run the application
-
-```bash
-python main.py
-```
-
----
-
-## Dependencies
-
-The project currently uses the following external package:
-
-```txt
-Pillow
-```
-
-Install manually if needed:
-
-```bash
-pip install Pillow
-```
-
----
+The original Python/Tkinter/SQLite desktop application this project was converted from is kept for reference in [`legacy-tkinter/`](./legacy-tkinter).
